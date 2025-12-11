@@ -1,0 +1,80 @@
+/* stronger visual tweaks — more obvious spacing, larger hero, bigger buttons/cards */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .8rem 1.25rem;
+  border-radius: .75rem;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary {
+  background: linear-gradient(90deg,#5b21b6,#7c3aed);
+  color: white;
+  border: none;
+  padding-left: 1.1rem;
+  padding-right: 1.1rem;
+  letter-spacing: 0.2px;
+}
+.btn-ghost {
+  background: white;
+  border: 1px solid #e6edf3;
+  color: #0f172a;
+}
+
+/* Hero: make it much larger and more prominent */
+.hero {
+  border-radius: 1rem;
+  padding: 3rem 3rem;
+  color: white;
+  background: linear-gradient(90deg,#7c3aed,#4f46e5);
+  box-shadow: 0 20px 48px rgba(79,70,229,0.12);
+}
+.display-xl { 
+  font-size: 3.25rem; /* bigger */
+  font-weight: 900; 
+  line-height: 1.03;
+  letter-spacing: -0.5px;
+}
+
+/* Cards: larger, taller, more breathing room */
+.card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  min-height: 8.25rem;
+  box-shadow: 0 12px 36px rgba(15,23,42,0.06);
+  border: 1px solid rgba(15,23,42,0.04);
+}
+
+/* Card content tweaks */
+.card .title {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.card .muted {
+  color: #64748b;
+  margin-top: 0.35rem;
+}
+
+/* Header nav emphasis */
+header .nav-btn {
+  padding: .6rem 1rem;
+  border-radius: .6rem;
+  font-weight: 700;
+}
+header .nav-btn.active {
+  box-shadow: 0 8px 20px rgba(79,70,229,0.12);
+}
+
+/* Slightly bigger overall base text for clearer contrast */
+html, body { font-size: 16.25px; }
+
+/* small responsive tweak so hero scales on mobile */
+@media (max-width: 640px) {
+  .hero { padding: 2rem; }
+  .display-xl { font-size: 2rem; }
+  .card { min-height: 6.5rem; padding: 1rem; }
+}
